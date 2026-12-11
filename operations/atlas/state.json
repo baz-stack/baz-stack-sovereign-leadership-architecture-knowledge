@@ -8,7 +8,7 @@
       "remote_id": "6b199cdbc472dd56bafccc81",
       "epoch": 2,
       "owner_attempt": "atlas-early-layout-20261210-01",
-      "phase": "IN_FLIGHT",
+      "phase": "WRITE_CONFIRMED",
       "payload_sha256": "3faa985c4acd10373bb3fb97d8ced5021954b2564c60f0d570fb59f170694733",
       "idempotency_key": "atlas-early-3faa985c4acd10373bb3fb97d8ced5021954b2564c60f0d5",
       "operation": "update",
@@ -33,7 +33,7 @@
         }
       ],
       "expires_at": null,
-      "destination_revision": "6b1b45ea0f88a793596b7d45",
+      "destination_revision": "6b1b46af2c5a5244b8fb1e6c",
       "request_sha256": "1d07f510c645f54d872adcdb9e46b342d04af567ec91d5f63b230234bb0e0eb0",
       "rollback_ref": "sha256:acf5631d1ae17c8b8207219f4ffd534169f0f8e36fcad002249bcb3fcf611cfb",
       "release_receipt": "sha256:fff270eecc50b9abf22e21123c66af82fe10b04302a53db57d25e8443b372df4",
@@ -46,53 +46,57 @@
       "destination": "https://bazporter.com/post/how-to-measure-coaching-effectiveness",
       "remote_id": "6b1b41c18a88dad63ed400b3",
       "epoch": 2,
-      "owner_attempt": "atlas-week-20261214-0",
-      "phase": "WRITE_CONFIRMED",
+      "owner_attempt": "atlas-quality-hold-20261210-0",
+      "phase": "IN_FLIGHT",
       "payload_sha256": "d94834bf9151349a1b84b2a97f75728ecdc8893795e0581782e2b39a3a926fee",
-      "idempotency_key": "atlas-create-d94834bf9151349a1b84b2a97f75728ecdc8893795e05817",
-      "operation": "create",
+      "idempotency_key": "atlas-quality-hold-6b1b41c18a88dad63ed400b3",
+      "operation": "update",
       "history": [],
       "expires_at": null,
-      "scheduled_for": "2026-12-14T16:00:00.000Z"
+      "scheduled_for": "2026-12-14T16:00:00.000Z",
+      "hold_reason": "Owner requires95+allcategoriesand3/3agentic; desktop still fails. Save draft and stop scheduled release."
     },
     "ghl:oAlPEtjNOE5jgybihQRP:new:are-masterminds-worth-it": {
       "destination": "https://bazporter.com/post/are-masterminds-worth-it",
       "remote_id": "6b1b41c32c5a5244b8fab9be",
       "epoch": 2,
-      "owner_attempt": "atlas-week-20261214-1",
-      "phase": "WRITE_CONFIRMED",
+      "owner_attempt": "atlas-quality-hold-20261210-1",
+      "phase": "IN_FLIGHT",
       "payload_sha256": "e74f59d940151ea5159c241e0cafbae0f3dd990315072084c11316c4c8e01552",
-      "idempotency_key": "atlas-create-e74f59d940151ea5159c241e0cafbae0f3dd990315072084",
-      "operation": "create",
+      "idempotency_key": "atlas-quality-hold-6b1b41c32c5a5244b8fab9be",
+      "operation": "update",
       "history": [],
       "expires_at": null,
-      "scheduled_for": "2026-12-16T16:00:00.000Z"
+      "scheduled_for": "2026-12-16T16:00:00.000Z",
+      "hold_reason": "Owner requires95+allcategoriesand3/3agentic; desktop still fails. Save draft and stop scheduled release."
     },
     "ghl:oAlPEtjNOE5jgybihQRP:new:how-to-choose-leadership-adviser": {
       "destination": "https://bazporter.com/post/how-to-choose-leadership-adviser",
       "remote_id": "6b1b41c44c87fa788696e703",
       "epoch": 2,
-      "owner_attempt": "atlas-week-20261214-2",
-      "phase": "WRITE_CONFIRMED",
+      "owner_attempt": "atlas-quality-hold-20261210-2",
+      "phase": "IN_FLIGHT",
       "payload_sha256": "8358d5546f6251af5bc51ffd7c27760db620c0b904b069a7ead156dad172efa4",
-      "idempotency_key": "atlas-create-8358d5546f6251af5bc51ffd7c27760db620c0b904b069a7",
-      "operation": "create",
+      "idempotency_key": "atlas-quality-hold-6b1b41c44c87fa788696e703",
+      "operation": "update",
       "history": [],
       "expires_at": null,
-      "scheduled_for": "2026-12-18T16:00:00.000Z"
+      "scheduled_for": "2026-12-18T16:00:00.000Z",
+      "hold_reason": "Owner requires95+allcategoriesand3/3agentic; desktop still fails. Save draft and stop scheduled release."
     },
     "ghl:oAlPEtjNOE5jgybihQRP:new:ready-for-identity-work": {
       "destination": "https://bazporter.com/post/ready-for-identity-work",
       "remote_id": "6b1b41c6308dfcfc2bf93f99",
       "epoch": 2,
-      "owner_attempt": "atlas-week-20261214-3",
-      "phase": "WRITE_CONFIRMED",
+      "owner_attempt": "atlas-quality-hold-20261210-3",
+      "phase": "IN_FLIGHT",
       "payload_sha256": "4f844396c8dceede78f76f8b8781274e758f1286e67854485165ca138c106543",
-      "idempotency_key": "atlas-create-4f844396c8dceede78f76f8b8781274e758f1286e6785448",
-      "operation": "create",
+      "idempotency_key": "atlas-quality-hold-6b1b41c6308dfcfc2bf93f99",
+      "operation": "update",
       "history": [],
       "expires_at": null,
-      "scheduled_for": "2026-12-20T16:00:00.000Z"
+      "scheduled_for": "2026-12-20T16:00:00.000Z",
+      "hold_reason": "Owner requires95+allcategoriesand3/3agentic; desktop still fails. Save draft and stop scheduled release."
     }
   },
   "events": [
@@ -125,6 +129,30 @@
       "attempt": "atlas-early-layout-20261210-01",
       "phase": "IN_FLIGHT",
       "at": "2026-12-11T00:40:50.915Z"
+    },
+    {
+      "resource": "ghl:oAlPEtjNOE5jgybihQRP:new:how-to-measure-coaching-effectiveness",
+      "attempt": "atlas-quality-hold-20261210-0",
+      "phase": "IN_FLIGHT",
+      "at": "2026-12-11T00:48:20.977Z"
+    },
+    {
+      "resource": "ghl:oAlPEtjNOE5jgybihQRP:new:are-masterminds-worth-it",
+      "attempt": "atlas-quality-hold-20261210-1",
+      "phase": "IN_FLIGHT",
+      "at": "2026-12-11T00:48:20.977Z"
+    },
+    {
+      "resource": "ghl:oAlPEtjNOE5jgybihQRP:new:how-to-choose-leadership-adviser",
+      "attempt": "atlas-quality-hold-20261210-2",
+      "phase": "IN_FLIGHT",
+      "at": "2026-12-11T00:48:20.977Z"
+    },
+    {
+      "resource": "ghl:oAlPEtjNOE5jgybihQRP:new:ready-for-identity-work",
+      "attempt": "atlas-quality-hold-20261210-3",
+      "phase": "IN_FLIGHT",
+      "at": "2026-12-11T00:48:20.977Z"
     }
   ],
   "privacy": "Public article identifiers, canonical URLs, content hashes and publishing status only. Private copy, drafts, messages and evidence remain in owner-controlled systems.",
@@ -134,6 +162,25 @@
     "best_practices": 95,
     "seo": 95,
     "agentic_browsing": "3/3",
-    "status": "HOLD_PENDING_ARTICLE_RENDER_FIX"
+    "status": "HOLD_DESKTOP_LAYOUT_SHIFT",
+    "measured": {
+      "mobile": {
+        "performance": 97,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100,
+        "agentic_browsing": "3/3",
+        "cls": 0
+      },
+      "desktop": {
+        "performance": 83,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100,
+        "agentic_browsing": "2/3",
+        "cls": 0.282
+      }
+    },
+    "report": "https://pagespeed.web.dev/analysis/https-bazporter-com-post-still-struggling-after-coaching/po4psu21zva8fjmt67vx4b"
   }
 }
