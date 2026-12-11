@@ -7,10 +7,10 @@
       "destination": "https://bazporter.com/post/still-struggling-after-coaching",
       "remote_id": "6b199cdbc472dd56bafccc81",
       "epoch": 2,
-      "owner_attempt": "atlas-render-fix-20261210-01",
-      "phase": "WRITE_CONFIRMED",
-      "payload_sha256": "acf5631d1ae17c8b8207219f4ffd534169f0f8e36fcad002249bcb3fcf611cfb",
-      "idempotency_key": "atlas-render-acf5631d1ae17c8b8207219f4ffd534169f0f8e36fcad002",
+      "owner_attempt": "atlas-early-layout-20261210-01",
+      "phase": "IN_FLIGHT",
+      "payload_sha256": "3faa985c4acd10373bb3fb97d8ced5021954b2564c60f0d570fb59f170694733",
+      "idempotency_key": "atlas-early-3faa985c4acd10373bb3fb97d8ced5021954b2564c60f0d5",
       "operation": "update",
       "history": [
         {
@@ -24,14 +24,20 @@
           "operation": "update",
           "expires_at": null,
           "destination_revision": "6b1b40acc472dd56ba215e3e"
+        },
+        {
+          "phase": "VERIFIED_PUBLISHED",
+          "payload_sha256": "acf5631d1ae17c8b8207219f4ffd534169f0f8e36fcad002249bcb3fcf611cfb",
+          "destination_revision": "6b1b45ea0f88a793596b7d45",
+          "quality_gate": "FAIL_CLS_0.216"
         }
       ],
       "expires_at": null,
       "destination_revision": "6b1b45ea0f88a793596b7d45",
-      "request_sha256": "9d42d336f5a5b936d1886f809b93641aee7069c36382b5ec14dadc9d6958975d",
-      "rollback_ref": "sha256:61afa84fdc8e4567e303ab76227ee0d017bca75dba03efa0f73b9b060d48aac3",
-      "release_receipt": "sha256:953216503351c2eb1eb6274af5170849f251c557b85b34791215e1b375b03e52",
-      "baseline_revision": "6b1b40acc472dd56ba215e3e",
+      "request_sha256": "1d07f510c645f54d872adcdb9e46b342d04af567ec91d5f63b230234bb0e0eb0",
+      "rollback_ref": "sha256:acf5631d1ae17c8b8207219f4ffd534169f0f8e36fcad002249bcb3fcf611cfb",
+      "release_receipt": "sha256:fff270eecc50b9abf22e21123c66af82fe10b04302a53db57d25e8443b372df4",
+      "baseline_revision": "6b1b45ea0f88a793596b7d45",
       "armed_at": "2026-12-11T00:37:45.115Z",
       "render_patch_applied": true,
       "quality_verification_pending": true
@@ -113,6 +119,12 @@
       "attempt": "atlas-render-fix-20261210-01",
       "phase": "WRITE_CONFIRMED",
       "at": "2026-12-11T00:38:57.280Z"
+    },
+    {
+      "resource": "ghl:oAlPEtjNOE5jgybihQRP:6b199cdbc472dd56bafccc81",
+      "attempt": "atlas-early-layout-20261210-01",
+      "phase": "IN_FLIGHT",
+      "at": "2026-12-11T00:40:50.915Z"
     }
   ],
   "privacy": "Public article identifiers, canonical URLs, content hashes and publishing status only. Private copy, drafts, messages and evidence remain in owner-controlled systems.",
