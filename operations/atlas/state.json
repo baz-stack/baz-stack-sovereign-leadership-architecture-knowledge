@@ -8,7 +8,7 @@
       "remote_id": "6b199cdbc472dd56bafccc81",
       "epoch": 2,
       "owner_attempt": "atlas-render-fix-20261210-01",
-      "phase": "IN_FLIGHT",
+      "phase": "WRITE_CONFIRMED",
       "payload_sha256": "acf5631d1ae17c8b8207219f4ffd534169f0f8e36fcad002249bcb3fcf611cfb",
       "idempotency_key": "atlas-render-acf5631d1ae17c8b8207219f4ffd534169f0f8e36fcad002",
       "operation": "update",
@@ -27,12 +27,14 @@
         }
       ],
       "expires_at": null,
-      "destination_revision": "6b1b40acc472dd56ba215e3e",
+      "destination_revision": "6b1b45ea0f88a793596b7d45",
       "request_sha256": "9d42d336f5a5b936d1886f809b93641aee7069c36382b5ec14dadc9d6958975d",
       "rollback_ref": "sha256:61afa84fdc8e4567e303ab76227ee0d017bca75dba03efa0f73b9b060d48aac3",
       "release_receipt": "sha256:953216503351c2eb1eb6274af5170849f251c557b85b34791215e1b375b03e52",
       "baseline_revision": "6b1b40acc472dd56ba215e3e",
-      "armed_at": "2026-12-11T00:37:45.115Z"
+      "armed_at": "2026-12-11T00:37:45.115Z",
+      "render_patch_applied": true,
+      "quality_verification_pending": true
     },
     "ghl:oAlPEtjNOE5jgybihQRP:new:how-to-measure-coaching-effectiveness": {
       "destination": "https://bazporter.com/post/how-to-measure-coaching-effectiveness",
@@ -105,6 +107,12 @@
       "attempt": "atlas-render-fix-20261210-01",
       "phase": "IN_FLIGHT",
       "at": "2026-12-11T00:37:45.115Z"
+    },
+    {
+      "resource": "ghl:oAlPEtjNOE5jgybihQRP:6b199cdbc472dd56bafccc81",
+      "attempt": "atlas-render-fix-20261210-01",
+      "phase": "WRITE_CONFIRMED",
+      "at": "2026-12-11T00:38:57.280Z"
     }
   ],
   "privacy": "Public article identifiers, canonical URLs, content hashes and publishing status only. Private copy, drafts, messages and evidence remain in owner-controlled systems.",
