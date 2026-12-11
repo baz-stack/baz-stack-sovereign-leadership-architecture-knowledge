@@ -1,0 +1,82 @@
+{
+  "schema": "atlas-state/1",
+  "epoch": 2,
+  "producer": "atlas",
+  "assets": {
+    "ghl:oAlPEtjNOE5jgybihQRP:6b199cdbc472dd56bafccc81": {
+      "destination": "https://bazporter.com/post/still-struggling-after-coaching",
+      "remote_id": "6b199cdbc472dd56bafccc81",
+      "epoch": 2,
+      "owner_attempt": "atlas-repair-20261210-01",
+      "phase": "VERIFIED_PUBLISHED",
+      "payload_sha256": "61afa84fdc8e4567e303ab76227ee0d017bca75dba03efa0f73b9b060d48aac3",
+      "idempotency_key": "atlas-repair-61afa84fdc8e4567e303ab76227ee0d017bca75dba03efa0",
+      "operation": "update",
+      "history": [],
+      "expires_at": null,
+      "destination_revision": "6b1b40acc472dd56ba215e3e"
+    },
+    "ghl:oAlPEtjNOE5jgybihQRP:new:how-to-measure-coaching-effectiveness": {
+      "destination": "https://bazporter.com/post/how-to-measure-coaching-effectiveness",
+      "remote_id": "6b1b41c18a88dad63ed400b3",
+      "epoch": 2,
+      "owner_attempt": "atlas-week-20261214-0",
+      "phase": "WRITE_CONFIRMED",
+      "payload_sha256": "d94834bf9151349a1b84b2a97f75728ecdc8893795e0581782e2b39a3a926fee",
+      "idempotency_key": "atlas-create-d94834bf9151349a1b84b2a97f75728ecdc8893795e05817",
+      "operation": "create",
+      "history": [],
+      "expires_at": null,
+      "scheduled_for": "2026-12-14T16:00:00.000Z"
+    },
+    "ghl:oAlPEtjNOE5jgybihQRP:new:are-masterminds-worth-it": {
+      "destination": "https://bazporter.com/post/are-masterminds-worth-it",
+      "remote_id": "6b1b41c32c5a5244b8fab9be",
+      "epoch": 2,
+      "owner_attempt": "atlas-week-20261214-1",
+      "phase": "WRITE_CONFIRMED",
+      "payload_sha256": "e74f59d940151ea5159c241e0cafbae0f3dd990315072084c11316c4c8e01552",
+      "idempotency_key": "atlas-create-e74f59d940151ea5159c241e0cafbae0f3dd990315072084",
+      "operation": "create",
+      "history": [],
+      "expires_at": null,
+      "scheduled_for": "2026-12-16T16:00:00.000Z"
+    },
+    "ghl:oAlPEtjNOE5jgybihQRP:new:how-to-choose-leadership-adviser": {
+      "destination": "https://bazporter.com/post/how-to-choose-leadership-adviser",
+      "remote_id": "6b1b41c44c87fa788696e703",
+      "epoch": 2,
+      "owner_attempt": "atlas-week-20261214-2",
+      "phase": "WRITE_CONFIRMED",
+      "payload_sha256": "8358d5546f6251af5bc51ffd7c27760db620c0b904b069a7ead156dad172efa4",
+      "idempotency_key": "atlas-create-8358d5546f6251af5bc51ffd7c27760db620c0b904b069a7",
+      "operation": "create",
+      "history": [],
+      "expires_at": null,
+      "scheduled_for": "2026-12-18T16:00:00.000Z"
+    },
+    "ghl:oAlPEtjNOE5jgybihQRP:new:ready-for-identity-work": {
+      "destination": "https://bazporter.com/post/ready-for-identity-work",
+      "remote_id": "6b1b41c6308dfcfc2bf93f99",
+      "epoch": 2,
+      "owner_attempt": "atlas-week-20261214-3",
+      "phase": "WRITE_CONFIRMED",
+      "payload_sha256": "4f844396c8dceede78f76f8b8781274e758f1286e67854485165ca138c106543",
+      "idempotency_key": "atlas-create-4f844396c8dceede78f76f8b8781274e758f1286e6785448",
+      "operation": "create",
+      "history": [],
+      "expires_at": null,
+      "scheduled_for": "2026-12-20T16:00:00.000Z"
+    }
+  },
+  "events": [],
+  "privacy": "Public article identifiers, canonical URLs, content hashes and publishing status only. Private copy, drafts, messages and evidence remain in owner-controlled systems.",
+  "quality_gate": {
+    "performance": 95,
+    "accessibility": 95,
+    "best_practices": 95,
+    "seo": 95,
+    "agentic_browsing": "3/3",
+    "status": "HOLD_PENDING_ARTICLE_RENDER_FIX"
+  }
+}
